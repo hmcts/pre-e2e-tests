@@ -1,6 +1,14 @@
 # functional-tests catalogue
 
 ----------------------------------------------------------------------------------------------------
+** File:** `playwright-e2e/tests/pre-portal/functional-tests/manage-access.spec.ts`
+
+## Verify the Manage user access page displays the court selector
+- Navigate to Manage user access
+- Verify a court can be selected
+
+
+----------------------------------------------------------------------------------------------------
 ** File:** `playwright-e2e/tests/pre-portal/functional-tests/pre-portal-functional-level-3-user.spec.ts`
 
 ## Verify user is able to share recording with portal user, confirm playback is successful and unshare the recording afterwards
