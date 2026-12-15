@@ -5,7 +5,7 @@
 
 ## Verify Manage user access displays the selected court and its users
 - Navigate to Manage user access
-- Select and verify the court
+- Select and verify the correct court displayed
 - Verify the user access table headings and results
 
 
