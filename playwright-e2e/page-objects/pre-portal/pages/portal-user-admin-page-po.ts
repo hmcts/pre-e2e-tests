@@ -8,6 +8,9 @@ export class PortalUserAdminPage extends PrePortalBase {
   public readonly $static = {
     heading: this.page.getByRole('heading', { level: 1, name: 'User Access', exact: true }),
     courtSelector: this.page.locator('#courtNameSelector'),
+    userAccessTable: this.page.getByRole('table'),
+    userAccessTableHeadings: this.page.getByRole('table').getByRole('columnheader'),
+    userAccessTableRows: this.page.getByRole('table').locator('tbody tr'),
   } as const satisfies Record<string, Locator>;
 
   public async verifyUserIsOnPage(): Promise<void> {

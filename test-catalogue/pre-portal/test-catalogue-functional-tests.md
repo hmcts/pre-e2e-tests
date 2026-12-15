@@ -3,9 +3,10 @@
 ----------------------------------------------------------------------------------------------------
 ** File:** `playwright-e2e/tests/pre-portal/functional-tests/manage-access.spec.ts`
 
-## Verify the Manage user access page displays the court selector
+## Verify Manage user access displays the selected court and its users
 - Navigate to Manage user access
-- Verify a court can be selected
+- Select and verify the court
+- Verify the user access table headings and results
 
 
 ----------------------------------------------------------------------------------------------------
