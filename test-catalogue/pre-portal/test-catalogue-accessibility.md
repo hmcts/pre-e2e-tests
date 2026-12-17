@@ -16,4 +16,3 @@
 
 ## Verify accessibility on user admin page
 - Navigate to user admin page
-- Check accessibility on user admin page
