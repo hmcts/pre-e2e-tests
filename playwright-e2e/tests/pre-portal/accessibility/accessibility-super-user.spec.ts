@@ -1,4 +1,4 @@
-import { expect, test } from '../../../fixtures';
+import { test } from '../../../fixtures';
 import { config } from '../../../utils';
 
 test.describe('Set of tests to verify accessibility of pages within pre portal', () => {
