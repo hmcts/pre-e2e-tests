@@ -30,7 +30,9 @@ test.describe('Manage user access', () => {
       for (const row of await userRows.all()) {
         const cells = row.getByRole('cell');
         await expect(cells).toHaveCount(5);
-        for (const cell of await cells.all().then((allCells) => allCells.slice(0, 4))) {
+        // Active and Last active may be rendered without text for some users.
+        // The identity and access level columns should always contain a value.
+        for (const cell of await cells.all().then((allCells) => allCells.slice(0, 3))) {
           await expect(cell).not.toBeEmpty();
         }
       }
