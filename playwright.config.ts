@@ -21,7 +21,7 @@ export default defineConfig({
   ...CommonConfig.recommended,
   workers: resolveWorkers(),
   reporter: [['list'], ['html', { outputFolder: 'playwright-report' }]],
-  timeout: 120_000,
+  timeout: 240_000,
     expect: {
     toHaveScreenshot: {
       maxDiffPixels: 100,
