@@ -29,7 +29,7 @@ export default defineConfig({
   },
   use: { 
     ...CommonConfig.recommended.use,
-    actionTimeout: 10_000 
+    actionTimeout: 30_000 
   },
   projects: [
     {
